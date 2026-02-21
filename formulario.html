@@ -65,6 +65,42 @@
             </fieldset>
             <br>
 
+            <fieldset>
+                <legend>Perfil Académico</legend>
+
+                <label for="nivel-estudios">Nivel de Estudios *</label>
+                <select id="nivel-estudios" name="nivel_estudios" required>
+                    <option value="">Selecciona una opción</option>
+                    <option value="bachillerato">Bachillerato</option>
+                    <option value="pregrado">Pregrado Universitario</option>
+                    <option value="posgrado">Posgrado</option>
+                </select>
+                <br><br>
+
+                <label for="linkedin">Perfil de LinkedIn (Opcional)</label>
+                <input type="url" id="linkedin" name="linkedin" placeholder="https://linkedin.com/in/tu-perfil">
+                <br><br>
+
+                <label for="bio">Biografía / Objetivos de aprendizaje</label><br>
+                <textarea id="bio" name="biografia" rows="4" cols="40" placeholder="Cuéntanos qué tecnologías quieres aprender..."></textarea>
+            </fieldset>
+            <br>
+
+            <fieldset>
+                <legend>Términos y Preferencias</legend>
+
+                <input type="checkbox" id="newsletter" name="newsletter" value="si">
+                <label for="newsletter">Deseo recibir correos con nuevos cursos</label>
+                <br><br>
+
+                <input type="checkbox" id="terminos" name="terminos" value="aceptado" required>
+                <label for="terminos">Acepto los términos y condiciones *</label>
+            </fieldset>
+            <br>
+
+            <button type="submit">Completar Registro</button>
+            <button type="reset">Limpiar Formulario</button>
+
         </form>
     </main>
 </body>
